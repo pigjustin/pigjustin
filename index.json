@@ -1,0 +1,35 @@
+{
+  "name": "pigjustin MissAV Extensions",
+  "badgeLabel": "P",
+  "signingKey": "72f0b09eb0a5159462b511064878a60d961d4f9a28d76b10753a2abac4435eb3",
+  "contact": {
+    "website": "https://github.com/pigjustin/pigjustin"
+  },
+  "extensionList": {
+    "extensions": [
+      {
+        "name": "MissAV Zh",
+        "packageName": "eu.kanade.tachiyomi.animeextension.all.missavzh",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/pigjustin/pigjustin/repo/apk/aniyomi-all.missavzh-v14.35.apk",
+          "iconUrl": "https://raw.githubusercontent.com/pigjustin/pigjustin/repo/icon/eu.kanade.tachiyomi.animeextension.all.missavzh.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "35",
+        "versionName": "14.35",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "5029086388012224852",
+            "name": "MissAV Zh",
+            "language": "all",
+            "homeUrl": "https://missav.ws",
+            "mirrorUrls": [
+              "https://missav.ws"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
