@@ -1,6 +1,7 @@
 # pigjustin Anikku Extension Repository
 
 Personal extension repository for Anikku.
+Anikku Extension 補充套件 miss_av 外掛程式 修改內容 支援中文及日文 下載功能修復
 <!--
 **pigjustin/pigjustin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
