@@ -283,6 +283,30 @@
             ]
           }
         ]
+      },
+      {
+        "name": "MissAV Zh",
+        "packageName": "eu.kanade.tachiyomi.animeextension.zh.missavzh",
+        "resources": {
+          "apkUrl": "https://raw.githubusercontent.com/pigjustin/pigjustin/repo/apk/aniyomi-zh.missavzh-v14.40.apk",
+          "iconUrl": "https://raw.githubusercontent.com/pigjustin/pigjustin/repo/icon/eu.kanade.tachiyomi.animeextension.zh.missavzh.png"
+        },
+        "extensionLib": "14",
+        "versionCode": "40",
+        "versionName": "14.40",
+        "contentWarning": "CONTENT_WARNING_NSFW",
+        "sources": [
+          {
+            "id": "193958844783653343",
+            "name": "MissAV Zh",
+            "language": "zh",
+            "homeUrl": "https://missav.ws",
+            "mirrorUrls": [
+              "https://missav.ws",
+              "https://missav.ai"
+            ]
+          }
+        ]
       }
     ]
   }
